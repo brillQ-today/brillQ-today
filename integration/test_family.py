@@ -3,6 +3,7 @@
 import hashlib
 import importlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -36,8 +37,9 @@ def package(name):
 
 
 def run(name, *arguments, **options):
-    return subprocess.run([sys.executable, "-c", OFFLINE, f"brillq_{name}", *map(str, arguments)],
-                          capture_output=True, text=True, encoding="utf-8", timeout=120, stdin=subprocess.DEVNULL, **options)
+    return subprocess.run([sys.executable, "-c", OFFLINE, f"brillq_{name}", *map(str, arguments)], stdin=subprocess.DEVNULL,
+                          env={**os.environ, "PYTHONIOENCODING": "utf-8"},  # Windows would write to a pipe in its own code page
+                          capture_output=True, text=True, encoding="utf-8", timeout=120, **options)
 
 
 @each
