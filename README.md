@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/brillQ824/profile/main/brillQ.png" alt="brillQ" width="420">
+<img src="brillQ.png" alt="brillQ" width="420">
 
 <br>
 
