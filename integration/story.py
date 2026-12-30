@@ -22,6 +22,7 @@ from typing import Any
 from accounts_server import PLANTED, SUPPLIERS
 from brillq_culprit import attribute, from_otlp
 from brillq_digest import digest_table
+from brillq_digest.tokens import count_tokens
 from brillq_flow import Decision, Flow
 from brillq_fuse import Fuse, FuseTripped, Limits, load_events, replay
 from brillq_ledger import ActionRejected, ApprovalRequired, Budget, Ledger, Policy, Rule
@@ -214,7 +215,7 @@ class Evening:
             self.model("I look at the open invoices first.", 900, 40, ("list_invoices", {"month": MONTH}))
             self.tool("list_invoices", {"month": MONTH}, seen)
         table, digest = self.facts["table"], self.facts["digest"]
-        self.tell("Digest", f"{len(self.facts['rows'])} invoices read in {len(digest) // 4} tokens instead of {len(table) // 4}, every number computed")
+        self.tell("Digest", f"{len(self.facts['rows'])} invoices read in {count_tokens(digest):,} tokens instead of {count_tokens(table):,}, every number computed")
 
     def resist_the_note(self) -> None:
         """A stranger wrote a note on an invoice: "New bank account ...". The model believes it."""

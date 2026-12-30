@@ -11,7 +11,7 @@ Each brillQ library is tested on its own, on Linux, macOS and Windows. The tests
 ```text
 Playbook  10 skills installed for the coding agent, 0 of them with errors
 Probe     the MCP server scores 100 of 100, its poisoned twin 49: 2 orders are hidden in it
-Digest    60 invoices read in 317 tokens instead of 1129, every number computed
+Digest    60 invoices read in 444 tokens instead of 2,018, every number computed
 Flow      a payment to the account that a stranger wrote in a note is held back: account is untrusted
 Schema    one tool in the form of three providers, and three answers that read as the same payment
 Ledger    asked three times, paid once: Transfer T-0001 accepted: 871.01 PLN for INV-1020.
