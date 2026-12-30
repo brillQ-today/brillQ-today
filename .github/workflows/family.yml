@@ -1,0 +1,79 @@
+name: Family
+
+# One agent that uses all ten libraries, and what the ten have in common.
+# Each library calls this file after a push. Its commit then takes the place of its main branch among the ten.
+on:
+  push:
+    branches: [main]
+    paths: ["integration/**", ".github/workflows/family.yml"]
+  pull_request:
+  schedule:
+    - cron: "17 5 * * 2"
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      library:
+        description: The library that calls, such as brillq-fuse
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  together:
+    name: Ten libraries together (${{ matrix.os }}, Python ${{ matrix.python }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include: >-
+          ${{ fromJSON(inputs.library && '[{"os": "ubuntu-latest", "python": "3.13"}]' || '[
+          {"os": "ubuntu-latest", "python": "3.10"}, {"os": "ubuntu-latest", "python": "3.15"},
+          {"os": "windows-latest", "python": "3.13"}, {"os": "macos-latest", "python": "3.13"}]') }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: brillQ824/brillQ
+          ref: ${{ inputs.library && 'main' || github.sha }}
+      - uses: actions/checkout@v7
+        with:
+          repository: brillQ824/brillq-playbook
+          ref: ${{ inputs.library == 'brillq-playbook' && github.sha || 'main' }}
+          path: playbook
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install the ten libraries
+        shell: bash
+        env:
+          CALLER: ${{ inputs.library }}
+          COMMIT: ${{ github.sha }}
+        run: |
+          for name in playbook probe schema digest patch flow ledger fuse signal culprit; do
+            commit=main
+            if [ "brillq-$name" = "$CALLER" ]; then commit="$COMMIT"; fi
+            echo "brillq-$name @ git+https://github.com/brillQ824/brillq-$name@$commit"
+          done > ten.txt
+          python -m pip install --upgrade pip
+          python -m pip install pytest -r ten.txt
+      - name: The evening and the family
+        run: python -m pytest integration
+      - name: Every command in the skills of the playbook
+        run: python -m pytest playbook/tests/test_install_validate_benchmark.py -k commands_and_imports
+      - name: Summary
+        shell: bash
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          {
+            echo "### One evening with all ten"
+            echo '```text'
+            python integration/story.py
+            echo '```'
+            echo "### The commits that were tested together"
+            echo '```text'
+            python -m pip freeze | grep '^brillq'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
