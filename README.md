@@ -174,7 +174,7 @@ Each library is also tested on its own after every push: on Linux with every Pyt
 
 Papers and technical reports: https://brillq.today/rd#publications
 
-Publications and packages of **Ava Bernadeta Brill**:
+Publications and packages of **Bernadeta Jakubczak / Ava Bernadeta Brill**:
 
 <div align="center">
 
