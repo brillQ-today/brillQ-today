@@ -1,3 +1,13 @@
+<p align="center"><a name="menu"></a>
+<b><a href="https://brillq.today">Website</a></b>&nbsp;·
+<b><a href="#our-flagship-ten-open-libraries-for-ai-agents">Libraries</a></b>&nbsp;·
+<b><a href="#live-demo">Live&nbsp;demo</a></b>&nbsp;·
+<b><a href="#benchmarks">Benchmarks</a></b>&nbsp;·
+<b><a href="#research">Research</a></b>&nbsp;·
+<b><a href="#enterprise">Enterprise</a></b>&nbsp;·
+<b><a href="#contact">Contact</a></b>
+</p>
+
 <div align="center">
 
 <img src="brillQ.png" alt="brillQ" width="420">
@@ -6,9 +16,6 @@
 
 **AI that works in your industry.**
 
-[![Website](https://img.shields.io/badge/Website-brillq.today-D4AF37?style=flat-square)](https://brillq.today)
-[![Libraries](https://img.shields.io/badge/Libraries-10%20for%20AI%20agents-D4AF37?style=flat-square)](#our-flagship-ten-open-libraries-for-ai-agents)
-[![Research](https://img.shields.io/badge/Research-papers%20and%20profiles-D4AF37?style=flat-square)](#research-and-solutions)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-brillQ-1F2328?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/brillq)
 [![Location](https://img.shields.io/badge/Location-Poland-1F2328?style=flat-square)](#)
 
@@ -19,6 +26,19 @@
 ## Our flagship: ten open libraries for AI agents
 
 An AI agent that only talks needs little. One that edits code, pays invoices and calls other systems needs checks around it that do not depend on what the model feels like doing. We build them as ten small Python libraries. Each works on its own, needs no other package and shows its result as a picture you can send to anyone.
+
+<p align="center">
+<b><a href="https://github.com/brillQ-today/brillq-playbook">Playbook</a></b>&nbsp;·
+<b><a href="https://github.com/brillQ-today/brillq-probe">Probe</a></b>&nbsp;·
+<b><a href="https://github.com/brillQ-today/brillq-schema">Schema</a></b>&nbsp;·
+<b><a href="https://github.com/brillQ-today/brillq-digest">Digest</a></b>&nbsp;·
+<b><a href="https://github.com/brillQ-today/brillq-patch">Patch</a></b>&nbsp;·
+<b><a href="https://github.com/brillQ-today/brillq-flow">Flow</a></b>&nbsp;·
+<b><a href="https://github.com/brillQ-today/brillq-ledger">Ledger</a></b>&nbsp;·
+<b><a href="https://github.com/brillQ-today/brillq-fuse">Fuse</a></b>&nbsp;·
+<b><a href="https://github.com/brillQ-today/brillq-signal">Signal</a></b>&nbsp;·
+<b><a href="https://github.com/brillQ-today/brillq-culprit">Culprit</a></b>
+</p>
 
 <div align="center">
 
@@ -93,7 +113,9 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
 
 <sub>Python 3.10 or newer · Linux, macOS and Windows · Apache License 2.0 · Each result picture is drawn by its library from the real output of the built-in demo.</sub>
 
-## All ten together
+<p align="right"><a href="#menu">↑ Menu</a></p>
+
+## Live demo
 
 <div align="center">
 
@@ -103,24 +125,20 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
 
 An MCP server with a poisoned twin, a stranger's note with a new bank account, three providers that ask for the same payment, an agent in a loop, an exchange rate that somebody made up: each library has to catch its part, and the next one has to understand what it says. The [tests of the whole family](integration/) play this evening every week and after every push to any of the ten.
 
-[![Family tests](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillQ-today/family.yml?branch=main&style=flat-square&labelColor=2A2F35&logo=github&logoColor=white&label=ten%20libraries%20together)](https://github.com/brillQ-today/brillQ-today/actions/workflows/family.yml)
+Play the evening on your computer, without an API key:
 
-Each library is also tested on its own after every push: on Linux with every Python from 3.10 to 3.15, on macOS and on Windows. The results are public:
+```bash
+git clone https://github.com/brillQ-today/brillQ-today
+cd brillQ-today
+pip install -r integration/requirements.txt
+python integration/story.py
+```
 
-| Library | Tests | Coverage | Measured |
-|---|---|---|---|
-| **[Playbook](https://github.com/brillQ-today/brillq-playbook)** | [![Tests of brillQ Playbook](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-playbook/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-playbook/actions/workflows/ci.yml) | [![Coverage of brillQ Playbook](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-playbook%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-playbook/tree/coverage) | [![Measurement of brillQ Playbook](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-playbook/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-playbook/actions/workflows/validation.yml) |
-| **[Probe](https://github.com/brillQ-today/brillq-probe)** | [![Tests of brillQ Probe](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-probe/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-probe/actions/workflows/ci.yml) | [![Coverage of brillQ Probe](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-probe%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-probe/tree/coverage) | [![Measurement of brillQ Probe](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-probe/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-probe/actions/workflows/validation.yml) |
-| **[Schema](https://github.com/brillQ-today/brillq-schema)** | [![Tests of brillQ Schema](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-schema/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-schema/actions/workflows/ci.yml) | [![Coverage of brillQ Schema](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-schema%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-schema/tree/coverage) | [![Measurement of brillQ Schema](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-schema/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-schema/actions/workflows/validation.yml) |
-| **[Digest](https://github.com/brillQ-today/brillq-digest)** | [![Tests of brillQ Digest](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-digest/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-digest/actions/workflows/ci.yml) | [![Coverage of brillQ Digest](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-digest%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-digest/tree/coverage) | [![Measurement of brillQ Digest](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-digest/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-digest/actions/workflows/validation.yml) |
-| **[Patch](https://github.com/brillQ-today/brillq-patch)** | [![Tests of brillQ Patch](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-patch/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-patch/actions/workflows/ci.yml) | [![Coverage of brillQ Patch](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-patch%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-patch/tree/coverage) | [![Measurement of brillQ Patch](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-patch/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-patch/actions/workflows/validation.yml) |
-| **[Flow](https://github.com/brillQ-today/brillq-flow)** | [![Tests of brillQ Flow](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-flow/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-flow/actions/workflows/ci.yml) | [![Coverage of brillQ Flow](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-flow%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-flow/tree/coverage) | [![Measurement of brillQ Flow](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-flow/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-flow/actions/workflows/validation.yml) |
-| **[Ledger](https://github.com/brillQ-today/brillq-ledger)** | [![Tests of brillQ Ledger](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-ledger/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-ledger/actions/workflows/ci.yml) | [![Coverage of brillQ Ledger](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-ledger%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-ledger/tree/coverage) | [![Measurement of brillQ Ledger](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-ledger/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-ledger/actions/workflows/validation.yml) |
-| **[Fuse](https://github.com/brillQ-today/brillq-fuse)** | [![Tests of brillQ Fuse](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-fuse/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-fuse/actions/workflows/ci.yml) | [![Coverage of brillQ Fuse](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-fuse%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-fuse/tree/coverage) | [![Measurement of brillQ Fuse](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-fuse/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-fuse/actions/workflows/validation.yml) |
-| **[Signal](https://github.com/brillQ-today/brillq-signal)** | [![Tests of brillQ Signal](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-signal/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-signal/actions/workflows/ci.yml) | [![Coverage of brillQ Signal](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-signal%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-signal/tree/coverage) | [![Measurement of brillQ Signal](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-signal/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-signal/actions/workflows/validation.yml) |
-| **[Culprit](https://github.com/brillQ-today/brillq-culprit)** | [![Tests of brillQ Culprit](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-culprit/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-culprit/actions/workflows/ci.yml) | [![Coverage of brillQ Culprit](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-culprit%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-culprit/tree/coverage) | [![Measurement of brillQ Culprit](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-culprit/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-culprit/actions/workflows/validation.yml) |
+Each library also has a demo of its own. For example, `brillq-fuse demo` stops an agent that goes in circles.
 
-## Measured on data made by others
+<p align="right"><a href="#menu">↑ Menu</a></p>
+
+## Benchmarks
 
 <div align="center">
 
@@ -145,21 +163,30 @@ A tool that guards an agent should not only pass the tests of its author. So eac
 
 brillQ ran these measurements. GitHub repeats each of them after every change of the code and once a month, and one command repeats it on your computer. If you try a library on data of your own, open an issue in its repository and tell us what came out, good or bad.
 
-## About
+### Tests and coverage
 
-brillQ is an applied AI company based in Poland. It helps companies across industries use AI and builds the AI systems behind it, with a team of specialists for each project and one person accountable for the result.
+[![Family tests](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillQ-today/family.yml?branch=main&style=flat-square&labelColor=2A2F35&logo=github&logoColor=white&label=ten%20libraries%20together)](https://github.com/brillQ-today/brillQ-today/actions/workflows/family.yml)
 
-## What we do
+Each library is also tested on its own after every push: on Linux with every Python from 3.10 to 3.15, on macOS and on Windows. The results are public:
 
-- AI strategy and consulting
-- Executive AI advisory
-- AI architecture and engineering
-- Applied AI R&D: applied research and experimental development in our R&D Lab, including our own software libraries and AI systems built from that research
+| Library | Tests | Coverage | Measured |
+|---|---|---|---|
+| **[Playbook](https://github.com/brillQ-today/brillq-playbook)** | [![Tests of brillQ Playbook](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-playbook/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-playbook/actions/workflows/ci.yml) | [![Coverage of brillQ Playbook](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-playbook%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-playbook/tree/coverage) | [![Measurement of brillQ Playbook](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-playbook/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-playbook/actions/workflows/validation.yml) |
+| **[Probe](https://github.com/brillQ-today/brillq-probe)** | [![Tests of brillQ Probe](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-probe/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-probe/actions/workflows/ci.yml) | [![Coverage of brillQ Probe](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-probe%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-probe/tree/coverage) | [![Measurement of brillQ Probe](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-probe/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-probe/actions/workflows/validation.yml) |
+| **[Schema](https://github.com/brillQ-today/brillq-schema)** | [![Tests of brillQ Schema](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-schema/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-schema/actions/workflows/ci.yml) | [![Coverage of brillQ Schema](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-schema%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-schema/tree/coverage) | [![Measurement of brillQ Schema](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-schema/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-schema/actions/workflows/validation.yml) |
+| **[Digest](https://github.com/brillQ-today/brillq-digest)** | [![Tests of brillQ Digest](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-digest/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-digest/actions/workflows/ci.yml) | [![Coverage of brillQ Digest](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-digest%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-digest/tree/coverage) | [![Measurement of brillQ Digest](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-digest/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-digest/actions/workflows/validation.yml) |
+| **[Patch](https://github.com/brillQ-today/brillq-patch)** | [![Tests of brillQ Patch](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-patch/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-patch/actions/workflows/ci.yml) | [![Coverage of brillQ Patch](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-patch%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-patch/tree/coverage) | [![Measurement of brillQ Patch](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-patch/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-patch/actions/workflows/validation.yml) |
+| **[Flow](https://github.com/brillQ-today/brillq-flow)** | [![Tests of brillQ Flow](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-flow/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-flow/actions/workflows/ci.yml) | [![Coverage of brillQ Flow](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-flow%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-flow/tree/coverage) | [![Measurement of brillQ Flow](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-flow/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-flow/actions/workflows/validation.yml) |
+| **[Ledger](https://github.com/brillQ-today/brillq-ledger)** | [![Tests of brillQ Ledger](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-ledger/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-ledger/actions/workflows/ci.yml) | [![Coverage of brillQ Ledger](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-ledger%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-ledger/tree/coverage) | [![Measurement of brillQ Ledger](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-ledger/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-ledger/actions/workflows/validation.yml) |
+| **[Fuse](https://github.com/brillQ-today/brillq-fuse)** | [![Tests of brillQ Fuse](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-fuse/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-fuse/actions/workflows/ci.yml) | [![Coverage of brillQ Fuse](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-fuse%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-fuse/tree/coverage) | [![Measurement of brillQ Fuse](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-fuse/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-fuse/actions/workflows/validation.yml) |
+| **[Signal](https://github.com/brillQ-today/brillq-signal)** | [![Tests of brillQ Signal](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-signal/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-signal/actions/workflows/ci.yml) | [![Coverage of brillQ Signal](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-signal%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-signal/tree/coverage) | [![Measurement of brillQ Signal](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-signal/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-signal/actions/workflows/validation.yml) |
+| **[Culprit](https://github.com/brillQ-today/brillq-culprit)** | [![Tests of brillQ Culprit](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-culprit/ci.yml?branch=main&style=flat-square&labelColor=2A2F35&label=tests)](https://github.com/brillQ-today/brillq-culprit/actions/workflows/ci.yml) | [![Coverage of brillQ Culprit](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FbrillQ-today%2Fbrillq-culprit%2Fcoverage%2Fbadge.json&style=flat-square&labelColor=2A2F35)](https://github.com/brillQ-today/brillq-culprit/tree/coverage) | [![Measurement of brillQ Culprit](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillq-culprit/validation.yml?branch=main&style=flat-square&labelColor=2A2F35&label=measured)](https://github.com/brillQ-today/brillq-culprit/actions/workflows/validation.yml) |
 
-## Research and solutions
+<p align="right"><a href="#menu">↑ Menu</a></p>
 
-- Papers and technical reports: https://brillq.today/rd#publications
-- Solutions (software libraries and AI systems): https://brillq.today/solutions
+## Research
+
+Papers and technical reports: https://brillq.today/rd#publications
 
 Publications and packages of **Ava Bernadeta Brill**:
 
@@ -174,11 +201,30 @@ Publications and packages of **Ava Bernadeta Brill**:
 
 </div>
 
+<p align="right"><a href="#menu">↑ Menu</a></p>
+
+## Enterprise
+
+brillQ is an applied AI company based in Poland. It helps companies across industries use AI and builds the AI systems behind it, with a team of specialists for each project and one person accountable for the result.
+
+- AI strategy and consulting
+- Executive AI advisory
+- AI architecture and engineering
+- Applied AI R&D: applied research and experimental development in our R&D Lab, including our own software libraries and AI systems built from that research
+
+Solutions, from software libraries to whole AI systems: https://brillq.today/solutions
+
+Tell us what you want to build: hello@brillq.today
+
+<p align="right"><a href="#menu">↑ Menu</a></p>
+
 ## Contact
 
 - Website: https://brillq.today
 - LinkedIn: https://www.linkedin.com/company/brillq
 - Email: hello@brillq.today
+
+<p align="right"><a href="#menu">↑ Menu</a></p>
 
 ---
 

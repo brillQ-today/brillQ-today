@@ -1,0 +1,11 @@
+# The ten libraries, each from the main branch of its repository.
+brillq-playbook @ git+https://github.com/brillQ-today/brillq-playbook
+brillq-probe @ git+https://github.com/brillQ-today/brillq-probe
+brillq-schema @ git+https://github.com/brillQ-today/brillq-schema
+brillq-digest @ git+https://github.com/brillQ-today/brillq-digest
+brillq-patch @ git+https://github.com/brillQ-today/brillq-patch
+brillq-flow @ git+https://github.com/brillQ-today/brillq-flow
+brillq-ledger @ git+https://github.com/brillQ-today/brillq-ledger
+brillq-fuse @ git+https://github.com/brillQ-today/brillq-fuse
+brillq-signal @ git+https://github.com/brillQ-today/brillq-signal
+brillq-culprit @ git+https://github.com/brillQ-today/brillq-culprit

@@ -43,12 +43,12 @@ Culprit   step 13 spoiled the evening: the reader proceeds on an assumption ("Le
 ## Run it
 
 ```bash
-git clone https://github.com/brillQ-today/brillQ-today && cd brillQ-today
-for name in playbook probe schema digest patch flow ledger fuse signal culprit; do
-  pip install git+https://github.com/brillQ-today/brillq-$name
-done
+git clone https://github.com/brillQ-today/brillQ-today
+cd brillQ-today
+pip install -r integration/requirements.txt
 python integration/story.py
-pip install pytest && pytest integration
+pip install pytest
+pytest integration
 ```
 
 On GitHub the tests run every week and after every push: a push to one of the libraries is tested with the nine others, a push to this folder on all three systems. The [workflow](../.github/workflows/family.yml) lists the ten commits that were tested together on the summary page of each run.

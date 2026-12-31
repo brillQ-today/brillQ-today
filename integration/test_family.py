@@ -51,6 +51,11 @@ def test_needs_nothing_but_python(name):
     assert Path(package(name).__file__).with_name("py.typed").is_file()
 
 
+def test_the_requirements_name_the_ten():
+    lines = Path(__file__).with_name("requirements.txt").read_text(encoding="utf-8").splitlines()
+    assert lines[1:] == [f"brillq-{name} @ git+https://github.com/brillQ-today/brillq-{name}" for name in LIBRARIES]
+
+
 def test_all_ten_load_together_without_any_other_package():
     code = f"""
 import importlib, json, sys
