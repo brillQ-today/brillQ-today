@@ -35,11 +35,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          repository: brillQ824/brillQ
+          repository: brillQ-today/brillQ-today
           ref: ${{ inputs.library && 'main' || github.sha }}
       - uses: actions/checkout@v7
         with:
-          repository: brillQ824/brillq-playbook
+          repository: brillQ-today/brillq-playbook
           ref: ${{ inputs.library == 'brillq-playbook' && github.sha || 'main' }}
           path: playbook
       - uses: actions/setup-python@v7
@@ -54,7 +54,7 @@ jobs:
           for name in playbook probe schema digest patch flow ledger fuse signal culprit; do
             commit=main
             if [ "brillq-$name" = "$CALLER" ]; then commit="$COMMIT"; fi
-            echo "brillq-$name @ git+https://github.com/brillQ824/brillq-$name@$commit"
+            echo "brillq-$name @ git+https://github.com/brillQ-today/brillq-$name@$commit"
           done > ten.txt
           python -m pip install --upgrade pip
           python -m pip install pytest -r ten.txt

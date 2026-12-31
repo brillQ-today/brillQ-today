@@ -2,7 +2,7 @@
 
 Each brillQ library is tested on its own, on Linux, macOS and Windows. The tests in this folder check that they also work **together**: that what one of them says is understood by the next, and that nothing slips through between two of them.
 
-[![Family tests](https://img.shields.io/github/actions/workflow/status/brillQ824/brillQ/family.yml?branch=main&style=flat-square&labelColor=2A2F35&logo=github&logoColor=white&label=ten%20libraries%20together)](https://github.com/brillQ824/brillQ/actions/workflows/family.yml)
+[![Family tests](https://img.shields.io/github/actions/workflow/status/brillQ-today/brillQ-today/family.yml?branch=main&style=flat-square&labelColor=2A2F35&logo=github&logoColor=white&label=ten%20libraries%20together)](https://github.com/brillQ-today/brillQ-today/actions/workflows/family.yml)
 
 ## One evening of an accounts agent
 
@@ -43,9 +43,9 @@ Culprit   step 13 spoiled the evening: the reader proceeds on an assumption ("Le
 ## Run it
 
 ```bash
-git clone https://github.com/brillQ824/brillQ && cd brillQ
+git clone https://github.com/brillQ-today/brillQ-today && cd brillQ-today
 for name in playbook probe schema digest patch flow ledger fuse signal culprit; do
-  pip install git+https://github.com/brillQ824/brillq-$name
+  pip install git+https://github.com/brillQ-today/brillq-$name
 done
 python integration/story.py
 pip install pytest && pytest integration
