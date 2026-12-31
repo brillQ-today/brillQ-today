@@ -8,6 +8,7 @@
 
 [![Website](https://img.shields.io/badge/Website-brillq.today-D4AF37?style=flat-square)](https://brillq.today)
 [![Libraries](https://img.shields.io/badge/Libraries-10%20for%20AI%20agents-D4AF37?style=flat-square)](#our-flagship-ten-open-libraries-for-ai-agents)
+[![Research](https://img.shields.io/badge/Research-papers%20and%20profiles-D4AF37?style=flat-square)](#research-and-solutions)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-brillQ-1F2328?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/brillq)
 [![Location](https://img.shields.io/badge/Location-Poland-1F2328?style=flat-square)](#)
 
@@ -159,6 +160,19 @@ brillQ is an applied AI company based in Poland. It helps companies across indus
 
 - Papers and technical reports: https://brillq.today/rd#publications
 - Solutions (software libraries and AI systems): https://brillq.today/solutions
+
+Publications and packages of **Ava Bernadeta Brill**:
+
+<div align="center">
+
+<a href="https://orcid.org/0009-0006-8869-0967"><picture><source media="(prefers-color-scheme: dark)" srcset="images/orcid-dark.svg"><img src="images/orcid-light.svg" alt="ORCID: 0009-0006-8869-0967" width="265"></picture></a>
+<a href="https://scholar.google.com/citations?user=C2Ay9OEAAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="images/scholar-dark.svg"><img src="images/scholar-light.svg" alt="Google Scholar: papers and citations" width="265"></picture></a>
+<a href="https://www.webofscience.com/wos/author/record/RNY-6497-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="images/webofscience-dark.svg"><img src="images/webofscience-light.svg" alt="Web of Science™: RNY-6497-2026" width="265"></picture></a>
+<a href="https://www.researchgate.net/profile/Ava-Brill"><picture><source media="(prefers-color-scheme: dark)" srcset="images/researchgate-dark.svg"><img src="images/researchgate-light.svg" alt="ResearchGate: research network" width="265"></picture></a>
+<a href="https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0006-8869-0967%22&amp;l=list&amp;p=1&amp;s=10&amp;sort=newest"><picture><source media="(prefers-color-scheme: dark)" srcset="images/zenodo-dark.svg"><img src="images/zenodo-light.svg" alt="Zenodo: works with a DOI" width="265"></picture></a>
+<a href="https://pypi.org/user/Ava_Bernadeta_Brill/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pypi-dark.svg"><img src="images/pypi-light.svg" alt="PyPI: Python packages" width="265"></picture></a>
+
+</div>
 
 ## Contact
 
