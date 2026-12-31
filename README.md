@@ -21,7 +21,7 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/libraries-dark.svg"><img src="images/libraries-light.svg" alt="Ten brillQ libraries in the order of an agent run: before it starts, while it works, when you look back" width="100%"></picture>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="images/libraries-phone-dark.svg"><source media="(max-width: 700px)" srcset="images/libraries-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="images/libraries-dark.svg"><img src="images/libraries-light.svg" alt="Ten brillQ libraries in the order of an agent run: before it starts, while it works, when you look back" width="100%"></picture>
 
 </div>
 
@@ -96,7 +96,7 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
 
 <div align="center">
 
-<a href="integration/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/evening-dark.svg"><img src="images/evening-light.svg" alt="One agent, one evening, all ten at work: ten stations on a gold thread, from the skills of Playbook to Culprit, which finds the assumption that spoiled the evening" width="100%"></picture></a>
+<a href="integration/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="images/evening-phone-dark.svg"><source media="(max-width: 700px)" srcset="images/evening-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="images/evening-dark.svg"><img src="images/evening-light.svg" alt="One agent, one evening, all ten at work: ten stations on a gold thread, from the skills of Playbook to Culprit, which finds the assumption that spoiled the evening" width="100%"></picture></a>
 
 </div>
 
