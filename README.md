@@ -1,7 +1,6 @@
 <p align="center"><a name="menu"></a>
 <b><a href="https://brillq.today">Website</a></b>&nbsp;·
 <b><a href="#our-flagship-ten-open-libraries-for-ai-agents">Libraries</a></b>&nbsp;·
-<b><a href="#live-demo">Live&nbsp;demo</a></b>&nbsp;·
 <b><a href="#benchmarks">Benchmarks</a></b>&nbsp;·
 <b><a href="#research">Research</a></b>&nbsp;·
 <b><a href="#enterprise">Enterprise</a></b>&nbsp;·
@@ -113,9 +112,7 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
 
 <sub>Python 3.10 or newer · Linux, macOS and Windows · Apache License 2.0 · Each result picture is drawn by its library from the real output of the built-in demo.</sub>
 
-<p align="right"><a href="#menu">↑ Menu</a></p>
-
-## Live demo
+### All ten together
 
 <div align="center">
 
@@ -124,17 +121,6 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
 </div>
 
 An MCP server with a poisoned twin, a stranger's note with a new bank account, three providers that ask for the same payment, an agent in a loop, an exchange rate that somebody made up: each library has to catch its part, and the next one has to understand what it says. The [tests of the whole family](integration/) play this evening every week and after every push to any of the ten.
-
-Play the evening on your computer, without an API key:
-
-```bash
-git clone https://github.com/brillQ-today/brillQ-today
-cd brillQ-today
-pip install -r integration/requirements.txt
-python integration/story.py
-```
-
-Each library also has a demo of its own. For example, `brillq-fuse demo` stops an agent that goes in circles.
 
 <p align="right"><a href="#menu">↑ Menu</a></p>
 
