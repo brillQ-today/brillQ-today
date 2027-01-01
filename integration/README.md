@@ -11,7 +11,7 @@ Each brillQ library is tested on its own, on Linux, macOS and Windows. The tests
 ```text
 Playbook  10 skills installed for the coding agent, 0 of them with errors
 Probe     the MCP server scores 100 of 100, its poisoned twin 49: 2 orders are hidden in it
-Digest    60 invoices read in 458 tokens instead of 2,138, every number computed
+Digest    60 invoices read in 402 tokens instead of 1,872, every number computed
 Flow      a payment to the account that a stranger wrote in a note is held back: account is untrusted
 Schema    one tool in the form of three providers, and three answers that read as the same payment
 Ledger    asked three times, paid once: Transfer T-0001 accepted: 871.01 PLN for INV-1020.
@@ -20,7 +20,7 @@ Fuse      the agent is stopped: 2 calls in a row brought nothing new: get_transf
 Patch     a patch with wrong line numbers lands where it belongs; one that fits two places changes nothing
 Signal    the trace of the evening has 25 spans and 0 errors against the OpenTelemetry conventions
 Fuse      the trace, played again, stops at the same call after 29,850 tokens
-Culprit   step 13 spoiled the evening: the reader proceeds on an assumption ("Let's assume")
+Culprit   step 16 spoiled the evening: the reader proceeds on an assumption ("Let's assume")
 ```
 
 ## What has to hold

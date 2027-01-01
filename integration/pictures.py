@@ -52,8 +52,8 @@ SOURCES = (
     Source("Ledger", "unasked second payments stopped", "Repeated payments held back"),
     Source("Fuse", "tokens it could save in failed runs", "Tokens of failed runs after the stop", other="three equal calls in a row", whose="three equal calls in a row"),
     Source("Signal", "wrong data in real traces found", "Wrong data found", other="a look at the attribute names alone", whose="names of the attributes alone"),
-    Source("Culprit", "decisive step named, 65 team runs", "The decisive step, as experts marked it", bar="brillQ Culprit",
-           other="the first step with an error word", whose="first step with an error word"),
+    Source("Culprit", "marked step among its three causes", "All kinds of work together", bar="brillQ Culprit",
+           other="the three longest steps", whose="the three longest steps"),
 )
 
 
