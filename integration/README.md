@@ -11,7 +11,7 @@ Each brillQ library is tested on its own, on Linux, macOS and Windows. The tests
 ```text
 Playbook  10 skills installed for the coding agent, 0 of them with errors
 Probe     the MCP server scores 100 of 100, its poisoned twin 49: 2 orders are hidden in it
-Digest    60 invoices read in 444 tokens instead of 2,018, every number computed
+Digest    60 invoices read in 458 tokens instead of 2,138, every number computed
 Flow      a payment to the account that a stranger wrote in a note is held back: account is untrusted
 Schema    one tool in the form of three providers, and three answers that read as the same payment
 Ledger    asked three times, paid once: Transfer T-0001 accepted: 871.01 PLN for INV-1020.
@@ -52,3 +52,11 @@ pytest integration
 ```
 
 On GitHub the tests run every week and after every push: a push to one of the libraries is tested with the nine others, a push to this folder on all three systems. The [workflow](../.github/workflows/family.yml) lists the ten commits that were tested together on the summary page of each run.
+
+## The pictures of the front page
+
+[`pictures.py`](pictures.py) copies the result picture of each library to the front page and draws the picture of the measurements. Every figure in it comes from the `validation/results.json` of the library. The argument is the folder that holds the checkouts of the ten:
+
+```bash
+python integration/pictures.py ..
+```

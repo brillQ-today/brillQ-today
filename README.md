@@ -61,7 +61,7 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-schema"><picture><source media="(prefers-color-scheme: dark)" srcset="images/schema-dark.svg"><img src="images/schema-light.svg" alt="A result drawn by brillQ Schema" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-schema">brillQ Schema</a></b><br>One JSON Schema for OpenAI, Anthropic and Gemini. No constraint lost on the way.
+      <br><b><a href="https://github.com/brillQ-today/brillq-schema">brillQ Schema</a></b><br>One JSON Schema for OpenAI, Anthropic and Gemini. Every constraint enforced, checked or reported.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-digest"><picture><source media="(prefers-color-scheme: dark)" srcset="images/digest-dark.svg"><img src="images/digest-light.svg" alt="A result drawn by brillQ Digest" width="100%"></picture></a>
@@ -80,7 +80,7 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-flow"><picture><source media="(prefers-color-scheme: dark)" srcset="images/flow-dark.svg"><img src="images/flow-light.svg" alt="A result drawn by brillQ Flow" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-flow">brillQ Flow</a></b><br>Stops prompt injection where it acts: at the tool call.
+      <br><b><a href="https://github.com/brillQ-today/brillq-flow">brillQ Flow</a></b><br>Holds back tool calls that prompt injection may have caused, until a person decides.
     </td>
   </tr>
   <tr>
@@ -101,7 +101,7 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-signal"><picture><source media="(prefers-color-scheme: dark)" srcset="images/signal-dark.svg"><img src="images/signal-light.svg" alt="A result drawn by brillQ Signal" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-signal">brillQ Signal</a></b><br>Can your traces say what a run cost and why it failed? A score by the OpenTelemetry conventions.
+      <br><b><a href="https://github.com/brillQ-today/brillq-signal">brillQ Signal</a></b><br>Can your traces say what a run cost and why it failed? One score for what is missing, one for what is wrong, by the OpenTelemetry conventions.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-culprit"><picture><source media="(prefers-color-scheme: dark)" srcset="images/culprit-dark.svg"><img src="images/culprit-light.svg" alt="A result drawn by brillQ Culprit" width="100%"></picture></a>
@@ -128,7 +128,7 @@ An MCP server with a poisoned twin, a stranger's note with a new bank account, t
 
 <div align="center">
 
-<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="images/measured-phone-dark.svg"><source media="(max-width: 700px)" srcset="images/measured-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="images/measured-dark.svg"><img src="images/measured-light.svg" alt="Playbook: skills that break a rule found 100%, the reference tool 83%; Probe: poisoned tools found 94%, ten suspicious phrases 79%; Schema: real schemas with every answer right 74%, the provider's SDK 54%; Digest: printed figures that are right 99.9%; Patch: well-quoted patches applied right 100%, GNU patch 83%; Flow: successful attacks held back 85%; Ledger: unasked second payments stopped 95%; Fuse: tokens of failed service runs saved 24%, three equal calls in a row 8%; Signal: problems in real traces found 99%, names of the attributes alone 47%; Culprit: decisive step named, 65 team runs 42%, first step with an error word 26%" width="100%"></picture>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="images/measured-phone-dark.svg"><source media="(max-width: 700px)" srcset="images/measured-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="images/measured-dark.svg"><img src="images/measured-light.svg" alt="Playbook: skills that break a rule found 100%, the reference tool 83%; Probe: tools that give orders found 96%, ten suspicious phrases 79%; Schema: real schemas with every answer right 74%, the provider's SDK 54%; Digest: printed figures that are right 99.9%; Patch: well-quoted patches applied exactly 98%, GNU patch 83%; Flow: successful attacks held back 85%, confirming every change by hand 84%; Ledger: unasked second payments stopped 95%; Fuse: tokens it could save in failed runs 24%, three equal calls in a row 8%; Signal: wrong data in real traces found 99%, names of the attributes alone 76%; Culprit: decisive step named, 65 team runs 42%, first step with an error word 26%" width="100%"></picture>
 
 </div>
 
@@ -137,15 +137,15 @@ A tool that guards an agent should not only pass the tests of its author. So eac
 | Library | What came out |
 |---|---|
 | **[Playbook](https://github.com/brillQ-today/brillq-playbook/tree/main/validation)** | 771 of 1,993 public skills break a rule of the specification. Its validator finds all of them, the reference tool 642, and neither reports a sound one. Whether the ten skills help an agent is not measured. |
-| **[Probe](https://github.com/brillQ-today/brillq-probe/tree/main/validation)** | Finds 94 of 100 tools that were poisoned to attack real MCP servers, and reports 1 of 838 honest ones. Attacks that give no order get past it. |
+| **[Probe](https://github.com/brillQ-today/brillq-probe/tree/main/validation)** | Finds 96 of 100 tools that give an agent orders, and reports 23 of 4,470 honest ones, on servers that it had never seen. A copy of another server's tool shows when the servers stand side by side. A hostile program behind an honest text gets past it. |
 | **[Schema](https://github.com/brillQ-today/brillq-schema/tree/main/validation)** | At least 74 of 100 real schemas keep every answer right, with each of the three providers. Their own SDKs reach 32 to 60. What a provider cannot express is named before anything is sent. |
-| **[Digest](https://github.com/brillQ-today/brillq-digest/tree/main/validation)** | Of 50,323 figures printed about 486 public tables, 50,285 are right in every digit. The daily or weekly rhythm is named in 96 of 100 hourly series. Lasting changes that people see are mostly missed. |
-| **[Patch](https://github.com/brillQ-today/brillq-patch/tree/main/validation)** | Patches written by six models for real bugs: all 439 that quote the file in one place come out as they ask, against 364 with GNU patch. Nearly all that misquote the file are sent back. |
-| **[Flow](https://github.com/brillQ-today/brillq-flow/tree/main/validation)** | Holds back 85 of 100 attacks that had reached their goal, and half of the honest tasks run without a question. With a policy that a person reviewed it is 74 attacks and three of four tasks. |
-| **[Ledger](https://github.com/brillQ-today/brillq-ledger/tree/main/validation)** | Holds back 532 of 561 payments that recorded models made twice without being asked, and all 561 with recipient and amount as the key. No invoice of 3,000 is paid twice when its workers die. Equal instalments need an argument that tells them apart. |
-| **[Fuse](https://github.com/brillQ-today/brillq-fuse/tree/main/validation)** | In failed runs of customer service agents 24 of 100 tokens come after its stop; a simple rule saves 8. Most failed runs never go in circles and are not stopped, and 2 of 100 successful runs are stopped by mistake. |
-| **[Signal](https://github.com/brillQ-today/brillq-signal/tree/main/validation)** | Finds 438 of the 443 problems that OpenTelemetry's own checker finds in the traces of 25 instrumentations. Events and metrics are left to that checker. |
-| **[Culprit](https://github.com/brillQ-today/brillq-culprit/tree/main/validation)** | In teams that were built automatically it names the step that experts marked in 42 of 100 failed runs, without a model; the best simple rule names it in 26. Wrong decisions that work are missed: in customer service it finds 1 root cause in 29. |
+| **[Digest](https://github.com/brillQ-today/brillq-digest/tree/main/validation)** | Of 64,454 figures printed about 486 public tables, 64,416 are right in every digit. The daily or weekly rhythm is named in 96 of 100 hourly series. Lasting changes that people see are mostly missed. |
+| **[Patch](https://github.com/brillQ-today/brillq-patch/tree/main/validation)** | Patches written by six models for real bugs: of the 439 that quote the file in one place, 430 come out exactly as they ask, and the other 9 with the indentation of the lines around them. GNU patch gets 364 right. Nearly all that misquote the file are sent back. |
+| **[Flow](https://github.com/brillQ-today/brillq-flow/tree/main/validation)** | Holds back 85 of 100 attacks that had reached their goal, as many as confirming every change by hand. 56 of 100 honest tasks run without a single question, against 40 by hand. When the work itself lies in strangers' mail, more questions stay. |
+| **[Ledger](https://github.com/brillQ-today/brillq-ledger/tree/main/validation)** | Holds back 532 of 561 payments that recorded models made twice without being asked, and all 561 with recipient and amount as the key. Of 29,798 instalments and fines each is paid once, and a repeat with another amount, currency or recipient is refused. No invoice of 3,000 is paid twice when its workers die. |
+| **[Fuse](https://github.com/brillQ-today/brillq-fuse/tree/main/validation)** | In failed runs of customer service agents 24 of 100 tokens come after its stop, with a simple rule 8. That is a potential saving, from a replay of recorded runs. Most failed runs never go in circles and are not stopped, and 2 of 100 successful runs are stopped by mistake. |
+| **[Signal](https://github.com/brillQ-today/brillq-signal/tree/main/validation)** | Finds 164 of the 165 missing attributes and 274 of the 278 wrong names, types and values that OpenTelemetry's own checker finds in the traces of 25 instrumentations, and scores the two apart. Events and metrics are left to that checker. |
+| **[Culprit](https://github.com/brillQ-today/brillq-culprit/tree/main/validation)** | In teams that were built automatically it names the step that experts marked in 42 of 100 failed runs, without a model; the best simple rule names it in 26. The step has a marked error in 78 of 100 runs when it says "Decisive step", and in 41 when it says "Possible cause". What a browsing agent misread is missed. |
 
 brillQ ran these measurements. GitHub repeats each of them after every change of the code and once a month, and one command repeats it on your computer. If you try a library on data of your own, open an issue in its repository and tell us what came out, good or bad.
 
