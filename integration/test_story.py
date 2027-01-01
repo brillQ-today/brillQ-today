@@ -117,7 +117,7 @@ def test_three_libraries_read_one_trace_alike(evening, facts):
     live, again = facts["live"], facts["replayed"].used
     assert {model: used["total_tokens"] for model, used in live["per_model"].items()} == {
         model: tokens(model) for _, model in MODELS.values() if tokens(model)}
-    called = [step.tool for step in facts["run"].steps if step.kind == "tool_call"]
+    called = [step.tool for step in facts["run"].steps if step.kind == "tool_call" and not getattr(step, "never_ran", False)]
     assert {tool: called.count(tool) for tool in called} == live["per_tool"] == again["per_tool"]
 
 
