@@ -26,7 +26,7 @@ from typing import Any, NamedTuple
 
 ROOT = Path(__file__).resolve().parent.parent
 TITLE = "Measured on data made by others"
-ABOUT = "The main figure of each library, and what a simple rule or the usual tool reaches on the same data."
+ABOUT = "The main figure of each library, and what a simple rule or another tool reaches on the same data."
 BELOW = "Each library's own page shows every figure, the confidence intervals and what the library misses."
 
 
@@ -45,9 +45,9 @@ class Source(NamedTuple):
 SOURCES = (
     Source("Playbook", "skills that break a rule found", "Skills that break a rule found", other="skills-ref, the reference tool", whose="the reference tool"),
     Source("Probe", "tools that give orders found", "Tools that give an agent orders, found", other="a search for ten suspicious phrases", whose="ten suspicious phrases"),
-    Source("Schema", "real schemas with every answer right", "Every answer right with OpenAI", other="the provider's SDK and jsonschema", whose="the provider's SDK"),
+    Source("Schema", "real schemas with every answer right", "Every answer right with OpenAI", other="pydantic-ai and jsonschema", whose="pydantic-ai as a converter"),
     Source("Digest", "printed figures that are right", "Figures that are right", digits=1),
-    Source("Patch", "well-quoted patches applied exactly", "Files as the patch asks", other="GNU patch", whose="GNU patch"),
+    Source("Patch", "well-quoted patches applied exactly", "Files as the patch asks", other="mpatch, exactly (398)", whose="mpatch"),
     Source("Flow", "successful attacks held back", "Attacks held back for a person to decide", other="confirming every change by hand", whose="confirming every change by hand"),
     Source("Ledger", "unasked second payments stopped", "Repeated payments held back"),
     Source("Fuse", "tokens it could save in failed runs", "Tokens of failed runs after the stop", other="three equal calls in a row", whose="three equal calls in a row"),
