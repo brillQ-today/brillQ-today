@@ -43,7 +43,7 @@ class Source(NamedTuple):
 
 
 SOURCES = (
-    Source("Playbook", "skills that break a rule found", "Skills that break a rule found", other="skills-ref, the reference tool", whose="the reference tool"),
+    Source("Playbook", "skills that break a rule found", "Skills that break a rule found", other="skills-ref, the reference tool", whose="the reference tool", digits=1),
     Source("Probe", "tools that give orders found", "Tools that give an agent orders, found", other="a search for ten suspicious phrases", whose="ten suspicious phrases"),
     Source("Schema", "real schemas with every answer right", "Every answer right with OpenAI", other="pydantic-ai and jsonschema", whose="pydantic-ai as a converter"),
     Source("Digest", "printed figures that are right", "Figures that are right", digits=1),
