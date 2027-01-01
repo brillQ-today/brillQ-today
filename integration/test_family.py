@@ -45,7 +45,7 @@ def run(name, *arguments, **options):
 @each
 def test_needs_nothing_but_python(name):
     found = distribution(f"brillq-{name}")
-    assert not found.requires
+    assert not [needed for needed in found.requires or () if "extra ==" not in needed]  # an extra is optional
     assert found.version == package(name).__version__
     assert found.metadata["Requires-Python"] == ">=3.10" and found.metadata["License-Expression"] == "Apache-2.0 AND OFL-1.1"
     assert Path(package(name).__file__).with_name("py.typed").is_file()
