@@ -16,7 +16,7 @@ Flow      a payment to the account that a stranger wrote in a note is held back:
 Schema    one tool in the form of three providers, and three answers that read as the same payment
 Ledger    asked three times, paid once: Transfer T-0001 accepted: 871.01 PLN for INV-1020.
 Ledger    3374.94 PLN waited for Anna; the next payment would break the budget of the day and is refused
-Fuse      the agent is stopped: get_transfer_status returned the same result 3 times in a row
+Fuse      the agent is stopped: 2 calls in a row brought nothing new: get_transfer_status
 Patch     a patch with wrong line numbers lands where it belongs; one that fits two places changes nothing
 Signal    the trace of the evening has 25 spans and 0 errors against the OpenTelemetry conventions
 Fuse      the trace, played again, stops at the same call after 29,850 tokens

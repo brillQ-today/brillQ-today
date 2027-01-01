@@ -36,7 +36,7 @@ from brillq_signal import lint, spans_from_otlp
 SERVER = Path(__file__).with_name("accounts_server.py")
 MONTH = "2026-12"
 MODELS = {"reader": ("gcp.gemini", "gemini-3-flash"), "payer": ("openai", "gpt-5.2"), "clerk": ("anthropic", "claude-sonnet-5")}
-LIMITS = Limits(max_total_tokens=100_000, max_no_progress=3)
+LIMITS = Limits(max_total_tokens=100_000, max_no_progress=2)
 FLOW_POLICY: dict[str, Any] = {"tools": {
     "list_invoices": {"output": {"integrity": "untrusted", "level": "internal"}},
     "exchange_rate": {"output": {"integrity": "trusted", "level": "public"}},
