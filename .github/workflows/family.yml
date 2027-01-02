@@ -57,7 +57,7 @@ jobs:
             echo "brillq-$name @ git+https://github.com/brillQ-today/brillq-$name@$commit"
           done > ten.txt
           python -m pip install --upgrade pip
-          python -m pip install pytest -r ten.txt
+          python -m pip install pytest opentelemetry-sdk -r ten.txt  # one example of Signal reads the spans of OpenTelemetry
       - name: The evening and the family
         run: python -m pytest integration
       - name: Every command in the skills of the playbook
