@@ -24,7 +24,7 @@
 
 ## Our flagship: ten open libraries for AI agents
 
-An AI agent that only talks needs little. One that edits code, pays invoices and calls other systems needs checks around it that do not depend on what the model feels like doing. We build them as ten small Python libraries. Each works on its own, needs no other package and shows its result as a picture you can send to anyone.
+An AI agent that only talks needs little. One that edits code, pays invoices and calls other systems needs checks around it that do not depend on what the model feels like doing. We build them as ten small Python libraries. Each works on its own, needs no other package, installs from PyPI with one command and shows its result as a picture you can send to anyone.
 
 <p align="center">
 <b><a href="https://github.com/brillQ-today/brillq-playbook">Playbook</a></b>&nbsp;·
@@ -51,21 +51,21 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-playbook"><picture><source media="(prefers-color-scheme: dark)" srcset="images/playbook-dark.svg"><img src="images/playbook-light.svg" alt="A result drawn by brillQ Playbook" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-playbook">brillQ Playbook</a></b><br>Ten skills that teach coding agents to build agent systems that hold up.
+      <br><b><a href="https://github.com/brillQ-today/brillq-playbook">brillQ Playbook</a></b><br>Ten skills that teach coding agents to build agent systems that hold up.<br><a href="https://pypi.org/project/brillq-playbook/"><code>pip install brillq-playbook</code></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-probe"><picture><source media="(prefers-color-scheme: dark)" srcset="images/probe-dark.svg"><img src="images/probe-light.svg" alt="A result drawn by brillQ Probe" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-probe">brillQ Probe</a></b><br>See your MCP server the way an agent does: hidden instructions, unclear tools, wrong answers.
+      <br><b><a href="https://github.com/brillQ-today/brillq-probe">brillQ Probe</a></b><br>See your MCP server the way an agent does: hidden instructions, unclear tools, wrong answers.<br><a href="https://pypi.org/project/brillq-probe/"><code>pip install brillq-probe</code></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-schema"><picture><source media="(prefers-color-scheme: dark)" srcset="images/schema-dark.svg"><img src="images/schema-light.svg" alt="A result drawn by brillQ Schema" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-schema">brillQ Schema</a></b><br>One JSON Schema for OpenAI, Anthropic and Gemini. Every constraint enforced, checked or reported.
+      <br><b><a href="https://github.com/brillQ-today/brillq-schema">brillQ Schema</a></b><br>One JSON Schema for OpenAI, Anthropic and Gemini. Every constraint enforced, checked or reported.<br><a href="https://pypi.org/project/brillq-schema/"><code>pip install brillq-schema</code></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-digest"><picture><source media="(prefers-color-scheme: dark)" srcset="images/digest-dark.svg"><img src="images/digest-light.svg" alt="A result drawn by brillQ Digest" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-digest">brillQ Digest</a></b><br>Tables and time series in a few hundred tokens, with every number computed, not guessed.
+      <br><b><a href="https://github.com/brillQ-today/brillq-digest">brillQ Digest</a></b><br>Tables and time series in a few hundred tokens, with every number computed, not guessed.<br><a href="https://pypi.org/project/brillq-digest/"><code>pip install brillq-digest</code></a>
     </td>
   </tr>
 </table>
@@ -76,21 +76,21 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-patch"><picture><source media="(prefers-color-scheme: dark)" srcset="images/patch-dark.svg"><img src="images/patch-light.svg" alt="A result drawn by brillQ Patch" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-patch">brillQ Patch</a></b><br>Applies the patches models actually write. When in doubt, it changes nothing.
+      <br><b><a href="https://github.com/brillQ-today/brillq-patch">brillQ Patch</a></b><br>Applies the patches models actually write. When in doubt, it changes nothing.<br><a href="https://pypi.org/project/brillq-patch/"><code>pip install brillq-patch</code></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-flow"><picture><source media="(prefers-color-scheme: dark)" srcset="images/flow-dark.svg"><img src="images/flow-light.svg" alt="A result drawn by brillQ Flow" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-flow">brillQ Flow</a></b><br>Holds back tool calls that prompt injection may have caused, until a person decides.
+      <br><b><a href="https://github.com/brillQ-today/brillq-flow">brillQ Flow</a></b><br>Holds back tool calls that prompt injection may have caused, until a person decides.<br><a href="https://pypi.org/project/brillq-flow/"><code>pip install brillq-flow</code></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-ledger"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ledger-dark.svg"><img src="images/ledger-light.svg" alt="A result drawn by brillQ Ledger" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-ledger">brillQ Ledger</a></b><br>Agents that pay, send and delete: approved, exactly once, within budget.
+      <br><b><a href="https://github.com/brillQ-today/brillq-ledger">brillQ Ledger</a></b><br>Agents that pay, send and delete: approved, exactly once, within budget.<br><a href="https://pypi.org/project/brillq-ledger/"><code>pip install brillq-ledger</code></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-fuse"><picture><source media="(prefers-color-scheme: dark)" srcset="images/fuse-dark.svg"><img src="images/fuse-light.svg" alt="A result drawn by brillQ Fuse" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-fuse">brillQ Fuse</a></b><br>A circuit breaker for AI agents that loop or overspend.
+      <br><b><a href="https://github.com/brillQ-today/brillq-fuse">brillQ Fuse</a></b><br>A circuit breaker for AI agents that loop or overspend.<br><a href="https://pypi.org/project/brillq-fuse/"><code>pip install brillq-fuse</code></a>
     </td>
   </tr>
 </table>
@@ -101,11 +101,11 @@ An AI agent that only talks needs little. One that edits code, pays invoices and
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-signal"><picture><source media="(prefers-color-scheme: dark)" srcset="images/signal-dark.svg"><img src="images/signal-light.svg" alt="A result drawn by brillQ Signal" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-signal">brillQ Signal</a></b><br>Can your traces say what a run cost and why it failed? One score for what is missing, one for what is wrong, by the OpenTelemetry conventions.
+      <br><b><a href="https://github.com/brillQ-today/brillq-signal">brillQ Signal</a></b><br>Can your traces say what a run cost and why it failed? One score for what is missing, one for what is wrong, by the OpenTelemetry conventions.<br><a href="https://pypi.org/project/brillq-signal/"><code>pip install brillq-signal</code></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/brillQ-today/brillq-culprit"><picture><source media="(prefers-color-scheme: dark)" srcset="images/culprit-dark.svg"><img src="images/culprit-light.svg" alt="A result drawn by brillQ Culprit" width="100%"></picture></a>
-      <br><b><a href="https://github.com/brillQ-today/brillq-culprit">brillQ Culprit</a></b><br>Which agent broke the task? Names the three most probable causes, and says how sure it is.
+      <br><b><a href="https://github.com/brillQ-today/brillq-culprit">brillQ Culprit</a></b><br>Which agent broke the task? Names the three most probable causes, and says how sure it is.<br><a href="https://pypi.org/project/brillq-culprit/"><code>pip install brillq-culprit</code></a>
     </td>
   </tr>
 </table>
