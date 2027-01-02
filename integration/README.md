@@ -40,6 +40,8 @@ Culprit   step 16 spoiled the evening: the reader proceeds on an assumption ("Le
 
 [`test_family.py`](test_family.py) checks what the ten have in common, on the installed packages: no other package is needed or loaded, wrong input gets one clear line and the exit code 2, every demo works with the network cut off, and every report is one file that loads nothing.
 
+[`test_skills.py`](test_skills.py) takes the ten skills of Playbook at their word: the Python code in them runs with the libraries that it names, and every command in them exists.
+
 ## Run it
 
 ```bash
